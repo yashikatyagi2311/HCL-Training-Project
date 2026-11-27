@@ -1,3 +1,4 @@
+
 # Bank Customer Churn Analysis
 Author: Yashika Tyagi | Roll No. 25003201001356
 
@@ -18,3 +19,6 @@ Python (pandas) + Oracle SQL + Power BI project (II Year Data Analyst, Project 8
 ## Using the real Kaggle file
 Replace the "RAW DATA" block in churn_analysis.py with `raw = pd.read_csv("Churn_Modelling.csv")`
 (drop RowNumber) - the cleaning, SQL and verification steps stay the same.
+# HCL-Training-Project
+data analysis project second year 
+
